@@ -1,0 +1,529 @@
+{
+ "tolerances": [
+  0.1,
+  0.01,
+  0.001
+ ],
+ "problems": {
+  "camera_40_0": {
+   "BiG-SAM": [
+    23,
+    122,
+    1268
+   ],
+   "Bi-FPG": [
+    13,
+    91,
+    438
+   ],
+   "IR-VFISTA": [
+    12,
+    49,
+    176
+   ],
+   "Malitsky": [
+    13,
+    36,
+    64
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    8,
+    23,
+    64
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    8,
+    23,
+    61
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    8,
+    26,
+    63
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    8,
+    23,
+    64
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    8,
+    23,
+    61
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    8,
+    26,
+    63
+   ]
+  },
+  "camera_40_1": {
+   "BiG-SAM": [
+    25,
+    144,
+    1373
+   ],
+   "Bi-FPG": [
+    14,
+    96,
+    494
+   ],
+   "IR-VFISTA": [
+    13,
+    51,
+    180
+   ],
+   "Malitsky": [
+    16,
+    53,
+    107
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    11,
+    26,
+    64
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    9,
+    28,
+    62
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    9,
+    30,
+    66
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    11,
+    26,
+    64
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    9,
+    28,
+    62
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    9,
+    30,
+    66
+   ]
+  },
+  "camera_128": {
+   "BiG-SAM": [
+    23,
+    123,
+    1307
+   ],
+   "Bi-FPG": [
+    13,
+    90,
+    443
+   ],
+   "IR-VFISTA": [
+    12,
+    49,
+    179
+   ],
+   "Malitsky": [
+    13,
+    40,
+    78
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    10,
+    24,
+    69
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    10,
+    24,
+    65
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    9,
+    27,
+    65
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    10,
+    24,
+    69
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    10,
+    24,
+    65
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    9,
+    27,
+    65
+   ]
+  },
+  "moon_48": {
+   "BiG-SAM": [
+    23,
+    92,
+    807
+   ],
+   "Bi-FPG": [
+    14,
+    99,
+    471
+   ],
+   "IR-VFISTA": [
+    12,
+    39,
+    136
+   ],
+   "Malitsky": [
+    14,
+    44,
+    90
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    10,
+    25,
+    66
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    10,
+    26,
+    63
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    8,
+    27,
+    62
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    10,
+    25,
+    66
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    10,
+    26,
+    63
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    8,
+    27,
+    62
+   ]
+  },
+  "example_a": {
+   "BiG-SAM": [
+    6482,
+    null,
+    null
+   ],
+   "Bi-FPG": [
+    80,
+    393,
+    1773
+   ],
+   "IR-VFISTA": [
+    8,
+    31,
+    111
+   ],
+   "Malitsky": [
+    6,
+    16,
+    43
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    23,
+    32,
+    37
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    17,
+    22,
+    26
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    15,
+    20,
+    27
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    13,
+    18,
+    23
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    13,
+    19,
+    25
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    13,
+    18,
+    24
+   ]
+  },
+  "example_b": {
+   "BiG-SAM": [
+    497,
+    null,
+    null
+   ],
+   "Bi-FPG": [
+    47,
+    288,
+    1480
+   ],
+   "IR-VFISTA": [
+    14,
+    51,
+    173
+   ],
+   "Malitsky": [
+    6,
+    16,
+    45
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    28,
+    39,
+    46
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    20,
+    27,
+    33
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    16,
+    21,
+    28
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    16,
+    23,
+    28
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    15,
+    20,
+    26
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    15,
+    21,
+    28
+   ]
+  },
+  "cancer_0": {
+   "BiG-SAM": [
+    6729,
+    null,
+    null
+   ],
+   "Bi-FPG": [
+    935,
+    3387,
+    null
+   ],
+   "IR-VFISTA": [
+    262,
+    889,
+    2911
+   ],
+   "Malitsky": [
+    150,
+    662,
+    2090
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    199,
+    274,
+    320
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    150,
+    204,
+    255
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    129,
+    177,
+    252
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    148,
+    205,
+    248
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    115,
+    157,
+    183
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    101,
+    137,
+    192
+   ]
+  },
+  "cancer_1": {
+   "BiG-SAM": [
+    null,
+    null,
+    null
+   ],
+   "Bi-FPG": [
+    1193,
+    4303,
+    null
+   ],
+   "IR-VFISTA": [
+    326,
+    1114,
+    3655
+   ],
+   "Malitsky": [
+    183,
+    742,
+    2814
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    293,
+    392,
+    451
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    175,
+    229,
+    294
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    152,
+    201,
+    308
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    178,
+    258,
+    305
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    134,
+    183,
+    252
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    118,
+    155,
+    267
+   ]
+  },
+  "wine_0": {
+   "BiG-SAM": [
+    2346,
+    null,
+    null
+   ],
+   "Bi-FPG": [
+    408,
+    1499,
+    5099
+   ],
+   "IR-VFISTA": [
+    108,
+    358,
+    1177
+   ],
+   "Malitsky": [
+    61,
+    209,
+    650
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    104,
+    147,
+    174
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    75,
+    106,
+    122
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    57,
+    85,
+    120
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    81,
+    126,
+    152
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    62,
+    96,
+    112
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    55,
+    83,
+    118
+   ]
+  },
+  "wine_1": {
+   "BiG-SAM": [
+    1612,
+    null,
+    null
+   ],
+   "Bi-FPG": [
+    346,
+    1296,
+    4420
+   ],
+   "IR-VFISTA": [
+    96,
+    317,
+    1028
+   ],
+   "Malitsky": [
+    58,
+    188,
+    600
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85, larger first weight": [
+    97,
+    140,
+    166
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75, larger first weight": [
+    68,
+    98,
+    119
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65, larger first weight": [
+    55,
+    76,
+    112
+   ],
+   "FIBiG, delta = 0.1, theta = 0.85": [
+    73,
+    113,
+    140
+   ],
+   "FIBiG, delta = 0.2, theta = 0.75": [
+    59,
+    87,
+    107
+   ],
+   "FIBiG, delta = 0.3, theta = 0.65": [
+    52,
+    73,
+    109
+   ]
+  }
+ }
+}

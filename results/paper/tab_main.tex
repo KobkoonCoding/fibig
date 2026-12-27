@@ -1,0 +1,13 @@
+\begin{tabular}{@{}l*{9}{r}@{}}
+\toprule
+ & \multicolumn{3}{c}{Example~\ref{ex:L2v2}} & \multicolumn{3}{c}{Image restoration} & \multicolumn{3}{c}{Classification}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Method & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$\\
+\midrule
+BiG-SAM & 6420 & $>$10000 & $>$10000 & 24 & 148 & 1655 & $>$5464 & $>$10000 & $>$10000\\
+Bi-FPG & 80 & 393 & 1772 & 13 & 93 & 459 & 1172 & 4283 & $>$10000\\
+IR-VFISTA & 8 & 31 & 111 & 13 & 54 & 203 & 249 & 839 & 2748\\
+Malitsky's method & \textbf{6} & \textbf{16} & 43 & 13 & 39 & 78 & 147 & 558 & 1809\\
+FIBiG & 13 & 18 & \textbf{24} & \textbf{8.5} & \textbf{27} & \textbf{69} & \textbf{131} & \textbf{208} & \textbf{344}\\
+\bottomrule
+\end{tabular}

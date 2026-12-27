@@ -1,0 +1,9 @@
+{
+ "platform": "Linux x86_64",
+ "python": "3.12.11",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "scikit-image": "0.26.0",
+ "scikit-learn": "1.10.0",
+ "clarabel": "0.11.1"
+}

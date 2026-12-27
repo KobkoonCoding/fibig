@@ -1,0 +1,8 @@
+# Python 3.13.5.  The stored results were computed with Python 3.12.11 and the versions in results/runs/environment.json.
+numpy==2.2.6
+scipy==1.16.2
+scikit-learn==1.8.0
+scikit-image==0.25.2
+clarabel==0.11.1
+matplotlib==3.10.6
+pytest
